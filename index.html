@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Kelompok</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -43,22 +45,66 @@
             border-radius: 8px;
         }
 
+        .project, .contact {
+            background-color: white;
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .project h2, .contact h2 {
+            color: #243b55;
+            text-align: center;
+        }
+
+        .project p, .contact p {
+            line-height: 1.7;
+            color: #444;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: #243b55;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
         footer {
             background-color: #243b55;
             color: white;
             text-align: center;
             padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .project, .contact {
+                margin: 15px;
+            }
         }
     </style>
 </head>
+
 <body>
 
+    <!-- HEADER -->
     <header>
         <h1>Portofolio Kelompok</h1>
         <p>Perkenalan 6 Anggota Kelompok</p>
     </header>
 
+    <!-- ANGGOTA KELOMPOK -->
     <main class="anggota">
+
         <div class="kartu">
             <img src="anggota1.jpg" alt="Foto Kevin Zahrel">
             <h3>Kevin Zahrel</h3>
@@ -88,10 +134,83 @@
             <img src="anggota6.jpg" alt="Foto Putra Ramadhan">
             <h3>Putra Ramadhan</h3>
         </div>
+
     </main>
 
+    <!-- PROJECT -->
+    <section class="project">
+
+        <h2>Project Kami</h2>
+
+        <h3>Aplikasi Pemesanan Tiket Bus C++</h3>
+
+        <p>
+            Project ini merupakan aplikasi pemesanan tiket bus
+            sederhana berbasis Command Line Interface (CLI)
+            yang dibuat menggunakan bahasa pemrograman C++.
+        </p>
+
+        <p>
+            Aplikasi ini menyediakan tiga pilihan rute perjalanan,
+            yaitu Malang - Surabaya, Malang - Pasuruan,
+            dan Malang - Jombang.
+        </p>
+
+        <p>
+            Program dilengkapi dengan sistem login Admin dan
+            Pengguna. Pengguna dapat melakukan pemesanan tiket,
+            memasukkan jumlah penumpang, serta menghitung total
+            pembayaran dan mendapatkan diskon berdasarkan
+            jumlah pembelian.
+        </p>
+
+        <p>
+            Melalui project ini, kami mempelajari penggunaan
+            variabel, array, fungsi, percabangan, dan perulangan
+            dalam bahasa pemrograman C++.
+        </p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Terima kasih telah mengunjungi portofolio
+            kelompok kami.
+        </p>
+
+        <p>
+            <strong>Kelompok:</strong><br>
+            Project Tiket Bus C++
+        </p>
+
+        <p>
+            <strong>GitHub:</strong><br>
+            <a href="https://github.com/fauzinuril949-tech/fauzi-portofolio"
+               target="_blank">
+                Kunjungi GitHub Kami
+            </a>
+        </p>
+
+        <p>
+            <strong>WhatsApp:</strong><br>
+            Tambahkan nomor WhatsApp kelompok di sini
+        </p>
+
+        <p>
+            <strong>Email:</strong><br>
+            Tambahkan email kelompok di sini
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
     <footer>
         <p>Portofolio Kelompok &copy; 2026</p>
+        <p>Project Tiket Bus C++ | Rekayasa Perangkat Lunak</p>
     </footer>
 
 </body>
